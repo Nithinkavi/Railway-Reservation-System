@@ -40,7 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-![Uploading image.png…]()
+<img width="554" height="478" alt="Screenshot 2026-10-23 104102" src="https://github.com/user-attachments/assets/0044f7f6-f13c-479c-95bd-375b6e9a2546" />
 
 
 
